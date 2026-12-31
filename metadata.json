@@ -1,0 +1,8 @@
+{
+    "uuid": "system-dashboard@local",
+    "name": "System Dashboard",
+    "description": "CPU, GPU, memory, network, drives, temperatures and top processes in one desktop panel.",
+    "version": "1.0.0",
+    "max-instances": "3",
+    "prevent-decorations": true
+}

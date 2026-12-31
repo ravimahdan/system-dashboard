@@ -1,0 +1,72 @@
+.sysdash {
+    spacing: 1.4em;
+}
+
+.sysdash-custom {
+    border-radius: 1em;
+    color: #efefef;
+}
+
+.sysdash-column {
+    spacing: 0.46em;
+}
+
+.sysdash-card {
+    border: 1px solid rgba(128,128,128,0.54);
+    border-radius: 0.55em;
+    background-color: rgba(128,128,128,0.09);
+    padding: 0.38em 0.54em;
+    spacing: 0.24em;
+}
+
+.sysdash-card.sysdash-heading {
+    background-color: rgba(128,128,128,0.18);
+    padding: 0.42em 0.54em;
+}
+
+.sysdash-list {
+    spacing: 0.3em;
+    padding-top: 0.3em;
+}
+
+.sysdash-row,
+.sysdash-title {
+    spacing: 0.6em;
+}
+
+.sysdash-title {
+    font-weight: bold;
+}
+
+.sysdash-custom .sysdash-title .sysdash-label,
+.sysdash-custom .sysdash-value {
+    color: #efefef;
+}
+
+.sysdash-custom .sysdash-label,
+.sysdash-custom .sysdash-value.sysdash-note,
+.sysdash-custom .sysdash-header .sysdash-value {
+    color: #b4b4b4;
+    font-weight: normal;
+}
+
+.sysdash-title .sysdash-label {
+    font-weight: bold;
+}
+
+.sysdash-title .sysdash-value {
+    font-size: 1.25em;
+}
+
+.sysdash-title .sysdash-value.sysdash-note,
+.sysdash-header .sysdash-value {
+    font-size: 1em;
+}
+
+.sysdash-value.warning {
+    color: #fbb315;
+}
+
+.sysdash-value.critical {
+    color: #ff8a8a;
+}

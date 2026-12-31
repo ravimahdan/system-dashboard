@@ -1,0 +1,154 @@
+{
+    "layout": {
+        "type": "layout",
+        "pages": [
+            "content",
+            "look"
+        ],
+        "content": {
+            "type": "page",
+            "title": "Content",
+            "sections": [
+                "cards",
+                "measuring"
+            ]
+        },
+        "look": {
+            "type": "page",
+            "title": "Look",
+            "sections": [
+                "size",
+                "colors"
+            ]
+        },
+        "cards": {
+            "type": "section",
+            "title": "Show",
+            "keys": [
+                "show-cpu",
+                "show-gpu",
+                "show-memory",
+                "show-network",
+                "show-drives",
+                "hidden-drives",
+                "show-processes"
+            ]
+        },
+        "measuring": {
+            "type": "section",
+            "title": "Measuring",
+            "keys": [
+                "interval"
+            ]
+        },
+        "size": {
+            "type": "section",
+            "title": "Layout",
+            "keys": [
+                "columns",
+                "scale"
+            ]
+        },
+        "colors": {
+            "type": "section",
+            "title": "Colors",
+            "keys": [
+                "follow-system-theme",
+                "accent-color",
+                "background-color",
+                "background-opacity"
+            ]
+        }
+    },
+    "show-cpu": {
+        "type": "switch",
+        "default": true,
+        "description": "CPU"
+    },
+    "show-gpu": {
+        "type": "switch",
+        "default": true,
+        "description": "GPU (NVIDIA)",
+        "tooltip": "Needs the nvidia-smi program, which comes with the NVIDIA driver."
+    },
+    "show-memory": {
+        "type": "switch",
+        "default": true,
+        "description": "Memory"
+    },
+    "show-network": {
+        "type": "switch",
+        "default": true,
+        "description": "Network"
+    },
+    "show-drives": {
+        "type": "switch",
+        "default": true,
+        "description": "Drives"
+    },
+    "hidden-drives": {
+        "type": "entry",
+        "default": "",
+        "description": "Drives to leave out",
+        "tooltip": "Mount folders separated by commas, for example: /home, /mnt/backup",
+        "dependency": "show-drives"
+    },
+    "show-processes": {
+        "type": "switch",
+        "default": true,
+        "description": "Top processes"
+    },
+    "interval": {
+        "type": "spinbutton",
+        "default": 2,
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "units": "seconds",
+        "description": "Update every"
+    },
+    "columns": {
+        "type": "combobox",
+        "default": 1,
+        "options": {
+            "One column": 1,
+            "Two columns": 2
+        },
+        "description": "Arrangement"
+    },
+    "scale": {
+        "type": "scale",
+        "default": 1.0,
+        "min": 0.6,
+        "max": 2.0,
+        "step": 0.05,
+        "description": "Size"
+    },
+    "follow-system-theme": {
+        "type": "switch",
+        "default": true,
+        "description": "Follow the Cinnamon theme",
+        "tooltip": "Turn off to use your custom appearance settings."
+    },
+    "accent-color": {
+        "dependency": "!follow-system-theme",
+        "type": "colorchooser",
+        "default": "#338ced",
+        "description": "Graphs and bars"
+    },
+    "background-color": {
+        "dependency": "!follow-system-theme",
+        "type": "colorchooser",
+        "default": "#191919",
+        "description": "Background"
+    },
+    "background-opacity": {
+        "dependency": "!follow-system-theme",
+        "type": "scale",
+        "default": 88,
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "description": "Background opacity (%)"
+    }
+}
